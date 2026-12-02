@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tylerflaherty.github.io/The-Ohio-Golf-Report/sitemap.xml
+Sitemap: https://tylerflaherty.github.io/The-Ohio-golf-report/sitemap.xml
